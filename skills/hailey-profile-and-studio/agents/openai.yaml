@@ -1,0 +1,11 @@
+interface:
+  display_name: "Hailey Profile and Studio"
+  short_description: "Read your own Hailey profile and creator studio"
+  default_prompt: "Use $hailey-profile-and-studio to summarize my Hailey profile and newest posts."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "cryptodam"
+      description: "CryptoDam MCP connection"
+      transport: "streamable_http"
+      url: "https://www.stuporeinvestment.com/mcp"

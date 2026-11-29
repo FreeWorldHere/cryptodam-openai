@@ -6,7 +6,7 @@ The owner has confirmed permission to use the existing Stupore Investment logo a
 
 Linked sources and returned provider content remain subject to their own terms and applicable agreements. The owner has attested that express ChatGPT distribution permission covers KRX, Massive and Kraken. The underlying agreements and their conditions were not independently reviewed for this package. This statement is not a general redistribution license, authorization to activate those providers, or a claim that any dataset is included here.
 
-The initial core package defers market-analysis and model-portfolio skills. Actual returned content still needs its source, date, attribution and applicable limitations; removing a skill does not filter server tools or establish content-rights compliance for every possible response.
+Version 0.4.0 adds the market-analysis and model-portfolio skills. Actual returned content still needs its source, date, attribution and applicable limitations; removing a skill does not filter server tools or establish content-rights compliance for every possible response.
 
 Do not copy third-party datasets, commercial application code, user records, reviewer fixtures or private agreement documents into this public repository. Questions about permitted use can be sent to [CryptoDam support](https://www.stuporeinvestment.com/contact). See the service [terms](https://www.stuporeinvestment.com/terms).
 

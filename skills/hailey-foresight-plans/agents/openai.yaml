@@ -1,0 +1,11 @@
+interface:
+  display_name: "Foresight Paper Plans"
+  short_description: "Read and save your own Foresight paper plans"
+  default_prompt: "Use $hailey-foresight-plans to show my Foresight paper plans on Apple."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "cryptodam"
+      description: "CryptoDam MCP connection"
+      transport: "streamable_http"
+      url: "https://www.stuporeinvestment.com/mcp"

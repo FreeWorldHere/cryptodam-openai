@@ -6,6 +6,6 @@ dependencies:
   tools:
     - type: "mcp"
       value: "cryptodam"
-      description: "CryptoDam read-only MCP connection"
+      description: "CryptoDam MCP connection"
       transport: "streamable_http"
       url: "https://www.stuporeinvestment.com/mcp"

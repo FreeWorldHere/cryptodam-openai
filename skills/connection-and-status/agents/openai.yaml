@@ -1,0 +1,11 @@
+interface:
+  display_name: "Connection and Status"
+  short_description: "This connection's access, service status and what is new"
+  default_prompt: "Use $connection-and-status to tell me what this connection may read and how to disconnect it."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "cryptodam"
+      description: "CryptoDam MCP connection"
+      transport: "streamable_http"
+      url: "https://www.stuporeinvestment.com/mcp"

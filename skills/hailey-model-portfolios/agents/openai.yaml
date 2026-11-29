@@ -1,0 +1,11 @@
+interface:
+  display_name: "Hailey Model Portfolios"
+  short_description: "The model portfolios, with their notice"
+  default_prompt: "Use $hailey-model-portfolios to show Hailey's short-term model portfolio and what changed since the previous one."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "cryptodam"
+      description: "CryptoDam MCP connection"
+      transport: "streamable_http"
+      url: "https://www.stuporeinvestment.com/mcp"

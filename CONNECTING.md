@@ -10,9 +10,11 @@
 | MCP URL | `https://www.stuporeinvestment.com/mcp` |
 | Transport | Streamable HTTP |
 | Authentication declared by the prepared package | OAuth with dynamic client registration (DCR) |
-| Reference consent | `reference:read` — CryptoDam reference information |
+| Reference consent | `reference:read` — CryptoDam reference information, Hailey prices, readings and model portfolios |
 | Workspace consent | `workspace:read` — saved Payday Floor plan count and summaries of authorized evidence packet versions |
 | Account consent | `account:read` — the signed-in member's own Hailey watchlist and alerts |
+| Records, each asked for separately | `protection:read` (CryptoDam protection records), `sendcheck:read` (SendCheck records), `profile:read` (Hailey profile and creator studio), `foresight:read` (Foresight paper plans), `plan:read` (the Hailey plan and its limits) |
+| Changes, each asked for separately and made only after the member confirms each one | `account:write` (the watchlist and alerts), `post:write` (publishing the member's own Hailey posts, which everyone can read and the member cannot delete), `foresight:write` (saving Foresight paper plans, never orders) |
 
 The URL is the existing service. These documents do not provision a server, change its authentication, create credentials or establish OAuth compatibility with a particular ChatGPT client. No extra identity scopes, client IDs or secret overrides are supplied here.
 
@@ -36,7 +38,7 @@ You can review or disconnect access through CryptoDam's Connected applications s
 
 ## Known coverage limits
 
-The prepared core package provides guidance for references, public-address checks and your own account summaries. Watchlists and alerts may be partial rather than complete history. Returned sources, timestamps, missing data and inactive/muted alert status matter. See [README.md](README.md).
+The package provides guidance for Hailey prices, readings, analyses and model portfolios, references, public-address checks, stablecoins, your own account summaries and records, and the confirmed changes above. Watchlists and alerts may be partial rather than complete history. Returned sources, timestamps, missing data and inactive/muted alert status matter. See [README.md](README.md).
 
 Optional market or portfolio tools may be unavailable. Do not activate providers, change permissions or enable settings simply to follow these instructions. If connection fails, send only a sanitized error description to [support](https://www.stuporeinvestment.com/contact).
 

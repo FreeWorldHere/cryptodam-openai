@@ -1,0 +1,11 @@
+interface:
+  display_name: "Hailey Posts"
+  short_description: "Publish your own post, after you read and agree"
+  default_prompt: "Use $hailey-publish-posts to help me publish my own short update on Apple under my Hailey profile."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "cryptodam"
+      description: "CryptoDam MCP connection"
+      transport: "streamable_http"
+      url: "https://www.stuporeinvestment.com/mcp"

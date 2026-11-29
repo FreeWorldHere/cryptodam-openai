@@ -1,0 +1,11 @@
+interface:
+  display_name: "SendCheck Records"
+  short_description: "Read your own saved recipients and links"
+  default_prompt: "Use $cryptodam-sendcheck-records to list my SendCheck saved recipients and active recipient links."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "cryptodam"
+      description: "CryptoDam MCP connection"
+      transport: "streamable_http"
+      url: "https://www.stuporeinvestment.com/mcp"

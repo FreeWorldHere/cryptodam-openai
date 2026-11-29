@@ -1,0 +1,11 @@
+interface:
+  display_name: "Hailey Watchlist Changes"
+  short_description: "Change your watchlist and alerts, after you confirm"
+  default_prompt: "Use $hailey-watchlist-changes to add Apple to my Hailey watchlist; show me the change before making it."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "cryptodam"
+      description: "CryptoDam MCP connection"
+      transport: "streamable_http"
+      url: "https://www.stuporeinvestment.com/mcp"
