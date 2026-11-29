@@ -1,6 +1,6 @@
 ---
 name: "setup"
-description: "Help a user connect the CryptoDam MCP service, understand its read-only scopes, or resolve missing CryptoDam tools through trusted sign-in. Use for this connector only, not general app or backend setup."
+description: "Help a user connect the CryptoDam MCP service, understand its permissions, or resolve missing CryptoDam tools through trusted sign-in. Use for this connector only, not general app or backend setup."
 ---
 
 # Connect CryptoDam
@@ -19,10 +19,20 @@ activate any server capability.
   MFA if required, and consent in the trusted browser UI. Do not collect, paste,
   store or troubleshoot by exposing passwords, MFA codes, authorization codes,
   tokens, callback URLs containing codes, or API keys in chat.
-- Explain the relevant consent: `reference:read` covers CryptoDam references;
-  `account:read` covers the signed-in member's own Hailey watchlist and alerts.
-  The optional `workspace:read` scope allows plan counts and summaries of accessible evidence packet versions. Existing grants keep their scopes. The user chooses what to authorize. A scope error requires their consent flow,
-  not a different user's identity or a backend credential.
+- Explain the relevant consent: `reference:read` covers CryptoDam references,
+  Hailey prices, readings and model portfolios; `account:read` covers the
+  signed-in member's own Hailey watchlist and alerts. Each other permission is
+  asked for separately: `workspace:read` (plan counts and summaries of accessible
+  evidence packet versions), `protection:read` (CryptoDam protection records),
+  `sendcheck:read` (SendCheck records), `profile:read` (Hailey profile and
+  creator studio), `foresight:read` (Foresight paper plans), `plan:read` (the
+  Hailey plan and its limits), and three that change something, each only after
+  the user confirms each change: `account:write` (the watchlist and alerts),
+  `post:write` (publishing the user's own Hailey posts) and `foresight:write`
+  (saving Foresight paper plans, never orders). Existing grants keep their
+  scopes. The user chooses what to authorize. A scope error requires their
+  consent flow, not a different user's identity or a backend credential.
+  `stupore_my_access` shows what the connection may read now.
 - Rediscover tools after the user reports completing connection. For a requested
   capability, success requires its listed tool to return successfully. An error
   or an empty personal list does not prove every other capability works.

@@ -1,6 +1,6 @@
 ---
 name: "cryptodam-safety-guidance"
-description: "Use CryptoDam's curated exchange profiles, emergency playbooks and security checklist to answer safety or recovery questions, with source dates and clear limits."
+description: "Use CryptoDam's curated exchange profiles and comparisons, the reviewed market incident archive, emergency playbooks and security checklist to answer safety or recovery questions, with source dates and clear limits."
 ---
 
 # CryptoDam safety guidance
@@ -23,6 +23,14 @@ Choose the smallest relevant read:
 - `cryptodam_exchange_profile`: pass the named `exchange`; omit it to obtain the
   covered names. Respect `list`, `not_found` and `ok` results. A name/website with
   no curated facts is an unprofiled exchange, not a completed assessment.
+- `cryptodam_compare_exchanges`: two to five exchanges side by side with the
+  same facts for each. Keep the returned order, which is not a ranking, and say
+  which facts a profile lacks.
+- `cryptodam_market_incidents`: CryptoDam's reviewed archive of market incidents
+  (outages, security incidents, stablecoin events, operational errors) and, with
+  `kind: "policy"`, Korean policy and supervisory items. Use `query` for an
+  exchange or asset, then an `id` for the full record with its sources. The
+  archive is not a complete list and says nothing about cover.
 - The connection's `search` accepts `query` in English/Korean (up to 200
   characters). Its `fetch` takes a returned document `id` and optional
   `language`; retrieve only material relevant to the question.

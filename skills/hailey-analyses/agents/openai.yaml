@@ -1,0 +1,11 @@
+interface:
+  display_name: "Hailey Analyses"
+  short_description: "Four-layer, cycles, Foresight and comparisons"
+  default_prompt: "Use $hailey-analyses to show Hailey's four-layer analysis and cycle analysis of Apple."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "cryptodam"
+      description: "CryptoDam MCP connection"
+      transport: "streamable_http"
+      url: "https://www.stuporeinvestment.com/mcp"

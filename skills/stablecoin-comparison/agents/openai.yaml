@@ -1,0 +1,11 @@
+interface:
+  display_name: "Stablecoin Comparison"
+  short_description: "Stablecoins side by side, nothing ranked"
+  default_prompt: "Use $stablecoin-comparison to compare USDC, USDT and DAI as CryptoDam's Stablecoin Risk Center lists them."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "cryptodam"
+      description: "CryptoDam MCP connection"
+      transport: "streamable_http"
+      url: "https://www.stuporeinvestment.com/mcp"

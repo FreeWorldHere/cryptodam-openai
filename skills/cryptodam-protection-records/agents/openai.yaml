@@ -1,0 +1,11 @@
+interface:
+  display_name: "CryptoDam Protection Records"
+  short_description: "Read your own covers, incidents and payouts"
+  default_prompt: "Use $cryptodam-protection-records to summarize my CryptoDam cover contracts, incidents and payouts without changing anything."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "cryptodam"
+      description: "CryptoDam MCP connection"
+      transport: "streamable_http"
+      url: "https://www.stuporeinvestment.com/mcp"
