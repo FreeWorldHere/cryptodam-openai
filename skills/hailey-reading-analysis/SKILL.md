@@ -23,6 +23,12 @@ Prices:
 - Read `status`: `latest_close` and `current` are as fresh as Hailey has,
   `delayed` is up to a day old and `stale` is old, so say so. These are not live
   quotes; never call them real-time.
+- When the price is present but `status` is `unknown`, give the price and
+  source and say “Observation time is unknown” / “시세 기준 시각을 확인할 수 없습니다.”
+  Treat a missing, invalid or future observation time the same way, including
+  with an older server. Never substitute the import time or the time you ran
+  the request. When the price itself is missing, say “Price unavailable” /
+  “시세 없음”; preserve a genuine numeric zero when reporting other fields.
 - When `matched_by_name` is true, say which symbol the name matched. When a
   ticker is `ambiguous`, ask which market or use a code from the matches.
 

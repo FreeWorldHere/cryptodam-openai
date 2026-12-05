@@ -6,11 +6,11 @@ Portable plugin package for a ChatGPT connection to CryptoDam and Silver Ocean H
 
 ## Package and connection guide
 
-- [Download the core plugin ZIP](downloads/cryptodam-openai-plugin-0.4.0.zip) · [SHA-256 checksum](downloads/SHA256SUMS.txt)
+- [Download the core plugin ZIP](downloads/cryptodam-openai-plugin-0.4.1.zip) · [SHA-256 checksum](downloads/SHA256SUMS.txt)
 - [Website connection guide](https://www.stuporeinvestment.com/connect/chatgpt/)
 - [Public package source](https://github.com/FreeWorldHere/cryptodam-openai)
 
-The ZIP contains `plugin.json`, `mcp.json`, the icon and seventeen skills. It is the plugin upload candidate; this repository's source-code ZIP includes additional documentation and is not the same artifact. Directory upload remains subject to OpenAI's requirements. Version 0.4.0 adds eleven workflows, for tools the CryptoDam server already serves: Hailey prices and readings, analyses and model portfolios; stablecoins compared; this connection's access and the service status; the member's own CryptoDam protection records, SendCheck records, Hailey profile and creator studio and Foresight paper plans; and changes to the member's own watchlist and alerts, Hailey posts and Foresight paper plans, each with its own permission and only after the member confirms.
+The ZIP contains `plugin.json`, `mcp.json`, the icon and seventeen skills. It is the plugin upload candidate; this repository's source-code ZIP includes additional documentation and is not the same artifact. Directory upload remains subject to OpenAI's requirements. Version 0.4.1 clarifies how to present an unknown observation time and a missing price in English and Korean. Version 0.4.0 added eleven workflows, for tools the CryptoDam server already serves: Hailey prices and readings, analyses and model portfolios; stablecoins compared; this connection's access and the service status; the member's own CryptoDam protection records, SendCheck records, Hailey profile and creator studio and Foresight paper plans; and changes to the member's own watchlist and alerts, Hailey posts and Foresight paper plans, each with its own permission and only after the member confirms.
 
 ## Intended core capabilities
 
