@@ -1,0 +1,17 @@
+{
+  "contract": "hailey-bilingual-observation-guidance",
+  "expect": {
+    "connector_unavailable_en": true,
+    "connector_unavailable_ko": true,
+    "connector_unknown_en": true,
+    "connector_unknown_ko": true,
+    "packaged_guidance_matches": true
+  },
+  "required_phrases": [
+    "Observation time is unknown",
+    "시세 기준 시각을 확인할 수 없습니다",
+    "Price unavailable",
+    "시세 없음"
+  ],
+  "schema": 1
+}
