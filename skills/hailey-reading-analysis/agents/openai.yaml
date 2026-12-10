@@ -1,6 +1,6 @@
 interface:
   display_name: "Hailey Prices and Readings"
-  short_description: "Prices with source and time, and symbol readings"
+  short_description: "Prices with source, time when known, and symbol readings"
   default_prompt: "Use $hailey-reading-analysis to show the latest prices of Samsung Electronics, Apple and Bitcoin with each source and time."
 dependencies:
   tools:

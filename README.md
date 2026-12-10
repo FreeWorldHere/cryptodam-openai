@@ -6,11 +6,11 @@ Portable plugin package for a ChatGPT connection to CryptoDam and Silver Ocean H
 
 ## Package and connection guide
 
-- [Download the core plugin ZIP](downloads/cryptodam-openai-plugin-0.4.1.zip) · [SHA-256 checksum](downloads/SHA256SUMS.txt)
+- [Download the core plugin ZIP](downloads/cryptodam-openai-plugin-0.4.2.zip) · [SHA-256 checksum](downloads/SHA256SUMS.txt)
 - [Website connection guide](https://www.stuporeinvestment.com/connect/chatgpt/)
 - [Public package source](https://github.com/FreeWorldHere/cryptodam-openai)
 
-The ZIP contains `plugin.json`, `mcp.json`, the icon and seventeen skills. It is the plugin upload candidate; this repository's source-code ZIP includes additional documentation and is not the same artifact. Directory upload remains subject to OpenAI's requirements. Version 0.4.1 clarifies how to present an unknown observation time and a missing price in English and Korean. Version 0.4.0 added eleven workflows, for tools the CryptoDam server already serves: Hailey prices and readings, analyses and model portfolios; stablecoins compared; this connection's access and the service status; the member's own CryptoDam protection records, SendCheck records, Hailey profile and creator studio and Foresight paper plans; and changes to the member's own watchlist and alerts, Hailey posts and Foresight paper plans, each with its own permission and only after the member confirms.
+The ZIP contains `plugin.json`, `mcp.json`, the icon and seventeen skills. It is the plugin upload candidate; this repository's source-code ZIP includes additional documentation and is not the same artifact. Directory upload remains subject to OpenAI's requirements. Version 0.4.2 gives a price's time only when it is known, in every description and workflow, as the CryptoDam server has since gateway 1.41.3. Version 0.4.1 clarifies how to present an unknown observation time and a missing price in English and Korean. Version 0.4.0 added eleven workflows, for tools the CryptoDam server already serves: Hailey prices and readings, analyses and model portfolios; stablecoins compared; this connection's access and the service status; the member's own CryptoDam protection records, SendCheck records, Hailey profile and creator studio and Foresight paper plans; and changes to the member's own watchlist and alerts, Hailey posts and Foresight paper plans, each with its own permission and only after the member confirms.
 
 ## Intended core capabilities
 
@@ -21,7 +21,7 @@ The ZIP contains `plugin.json`, `mcp.json`, the icon and seventeen skills. It is
 - Read available curated exchange profiles, distinguishing an assessed profile from a name/website-only listing.
 - Check supported public wallet-address formats and explain available risk labels. A valid format or absent risk label does not prove safety, ownership or recoverability.
 - Summarize the connected member's own Hailey watchlist and non-archived alerts without changing them.
-- Read Hailey prices with their source and time, symbol readings, the four-layer and cycle analyses, Hailey Foresight for members it is open to, and the model portfolios with their notice. None of it is investment advice.
+- Read Hailey prices with their source, and their time when known, symbol readings, the four-layer and cycle analyses, Hailey Foresight for members it is open to, and the model portfolios with their notice. None of it is investment advice.
 - Compare stablecoins as CryptoDam's Stablecoin Risk Center lists them, and explain this connection's access, the service status and product notes.
 - With a separate permission for each, read the member's own CryptoDam protection records, SendCheck records, Hailey profile and creator studio, Foresight paper plans and Hailey plan.
 - With its own permission and only after the member confirms each change: change the watchlist and alerts, publish a post the member read and agreed to (public, and the member cannot delete it), or save a Foresight paper plan (never an order).

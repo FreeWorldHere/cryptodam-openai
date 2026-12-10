@@ -25,7 +25,7 @@ investment advice.
 
 Do not tell the user to buy, sell or hold a holding or to copy a portfolio, do
 not adapt one to the user's money, goals or risk, and do not predict returns.
-For a holding's current price, use `hailey_prices` and name its source and time.
+For a holding's current price, use `hailey_prices` and name its source, and its time when known.
 
 Use the user's English/Korean and requested level of detail. Explicit user
 instructions outrank these workflow suggestions within platform safety and

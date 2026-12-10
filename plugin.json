@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "cryptodam",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "Hailey prices, readings, analyses and model portfolios; your own Hailey watchlist and alerts and, with separate permissions, your own CryptoDam and Hailey records and confirmed changes to your watchlist, alerts, Hailey posts and Foresight paper plans; CryptoDam safety references, address checks, stablecoins compared, Payday Floor scenarios and authorized evidence summaries.",
   "author": {
     "name": "CryptoDam",
@@ -27,7 +27,7 @@
       "interface": {
         "displayName": "CryptoDam & Hailey",
         "shortDescription": "Crypto safety, Hailey research and your account",
-        "longDescription": "Read Hailey prices for Korean stocks, U.S. stocks and crypto with each price's source and time, symbol readings, the four-layer and cycle analyses, symbols compared, Hailey Foresight for members it is open to, and the short, medium and long term model portfolios with their notice. Find CryptoDam's security and emergency-recovery guides, read curated exchange profiles and comparisons and the reviewed market incident archive, check supported public wallet-address formats, and compare stablecoins as CryptoDam's Stablecoin Risk Center lists them. With your consent, summarize your own Hailey watchlist and alerts; with a separate permission for each, read your own CryptoDam protection records, SendCheck records, Hailey profile and creator studio, Foresight paper plans and Hailey plan. With its own permission, and only after you confirm each change, add or remove watchlist symbols and create, pause, resume or delete price alerts; with another, publish a post you have read and agreed to under your own Hailey profile, where everyone can read it and you cannot delete it; with another, save a Foresight paper plan, which is never an order. Model expected USDC receipts in EURC using your inputs, and with workspace permission read saved Payday Floor plan counts and summaries of evidence packets you may access. Explain returned sources, dates, incomplete profiles and missing data. A valid address format or an absence of risk signals does not establish safety. Nothing trades, moves funds, approves payouts or guarantees recovery, and results are not investment advice. English and Korean workflows are included.",
+        "longDescription": "Read Hailey prices for Korean stocks, U.S. stocks and crypto with each price's source, and its time when known, symbol readings, the four-layer and cycle analyses, symbols compared, Hailey Foresight for members it is open to, and the short, medium and long term model portfolios with their notice. Find CryptoDam's security and emergency-recovery guides, read curated exchange profiles and comparisons and the reviewed market incident archive, check supported public wallet-address formats, and compare stablecoins as CryptoDam's Stablecoin Risk Center lists them. With your consent, summarize your own Hailey watchlist and alerts; with a separate permission for each, read your own CryptoDam protection records, SendCheck records, Hailey profile and creator studio, Foresight paper plans and Hailey plan. With its own permission, and only after you confirm each change, add or remove watchlist symbols and create, pause, resume or delete price alerts; with another, publish a post you have read and agreed to under your own Hailey profile, where everyone can read it and you cannot delete it; with another, save a Foresight paper plan, which is never an order. Model expected USDC receipts in EURC using your inputs, and with workspace permission read saved Payday Floor plan counts and summaries of evidence packets you may access. Explain returned sources, dates, incomplete profiles and missing data. A valid address format or an absence of risk signals does not establish safety. Nothing trades, moves funds, approves payouts or guarantees recovery, and results are not investment advice. English and Korean workflows are included.",
         "developerName": "CryptoDam",
         "category": "Productivity",
         "capabilities": [
@@ -106,7 +106,7 @@
               "expected_behavior": "Request workspace consent if needed. Use a returned packet ID and preserve scoped counts and reporting date. A decline, missing predecessor or empty result is handled explicitly; do not request raw evidence."
             },
             {
-              "description": "Show Hailey prices with each price's source and time.",
+              "description": "Show Hailey prices with each price's source, and its time when known.",
               "prompt": "Show the latest prices of Samsung Electronics, Apple and Bitcoin, with each price's source and time.",
               "tools_triggered": "hailey_prices",
               "expected_behavior": "Return each price with its currency, change basis, time and source: 한국거래소 통계정보 for the Korean stock's daily close, Massive for the U.S. stock's daily close and Kraken for crypto. Never call them real-time, and flag a stale status. If the price tools are not offered, say so instead of using another source. If the time is missing, invalid, in the future, or the tool reports unknown freshness, state that the observation time is unknown. Distinguish a missing price from a known price with an unknown observation time."
@@ -157,7 +157,7 @@
         "translations": {
           "ko-KR": {
             "subtitle": "암호자산 안전, Hailey 리서치와 내 계정",
-            "description": "Hailey의 국내 주식, 미국 주식, 코인 시세를 출처와 시각과 함께 보여 주고, 종목 판독값, 4계층·주기 분석, 종목 비교, 이용 가능한 회원을 위한 Hailey Foresight, 단기·중기·장기 모델 포트폴리오를 안내합니다. CryptoDam의 보안·긴급 복구 가이드, 거래소 프로필과 비교, 검토된 시장 사고 기록을 찾아보고, 지원하는 공개 지갑 주소의 형식을 확인하며, 스테이블코인을 CryptoDam 스테이블코인 위험 센터의 기준으로 비교합니다. 사용자 동의 후 본인의 Hailey 관심 목록과 알림을 요약하고, 권한마다 따로 동의하면 본인의 CryptoDam 보호 기록, SendCheck 기록, Hailey 프로필과 크리에이터 스튜디오, Foresight 모의 계획, Hailey 요금제를 읽습니다. 별도 권한과 변경마다의 확인을 거쳐서만 관심 목록과 알림을 바꾸고, 읽고 동의한 글을 내 Hailey 프로필로 게시하며(누구나 볼 수 있고 직접 지울 수 없음), 주문이 아닌 Foresight 모의 계획을 저장합니다. 입력한 조건으로 Payday Floor를 계산하고, 작업공간 권한에 동의하면 저장한 계획 수와 열람 가능한 심사 증빙 패킷 요약을 조회할 수 있습니다. 주소 형식이 유효하거나 위험 신호가 없다는 사실은 안전을 보장하지 않습니다. 거래, 자금 이동, 지급 승인이나 복구 보장을 수행하지 않으며, 결과는 투자 자문이 아닙니다. 영어와 한국어 안내를 지원합니다."
+            "description": "Hailey의 국내 주식, 미국 주식, 코인 시세를 출처와 함께 보여 주고(기준 시각은 확인할 수 있는 경우에만 표시), 종목 판독값, 4계층·주기 분석, 종목 비교, 이용 가능한 회원을 위한 Hailey Foresight, 단기·중기·장기 모델 포트폴리오를 안내합니다. CryptoDam의 보안·긴급 복구 가이드, 거래소 프로필과 비교, 검토된 시장 사고 기록을 찾아보고, 지원하는 공개 지갑 주소의 형식을 확인하며, 스테이블코인을 CryptoDam 스테이블코인 위험 센터의 기준으로 비교합니다. 사용자 동의 후 본인의 Hailey 관심 목록과 알림을 요약하고, 권한마다 따로 동의하면 본인의 CryptoDam 보호 기록, SendCheck 기록, Hailey 프로필과 크리에이터 스튜디오, Foresight 모의 계획, Hailey 요금제를 읽습니다. 별도 권한과 변경마다의 확인을 거쳐서만 관심 목록과 알림을 바꾸고, 읽고 동의한 글을 내 Hailey 프로필로 게시하며(누구나 볼 수 있고 직접 지울 수 없음), 주문이 아닌 Foresight 모의 계획을 저장합니다. 입력한 조건으로 Payday Floor를 계산하고, 작업공간 권한에 동의하면 저장한 계획 수와 열람 가능한 심사 증빙 패킷 요약을 조회할 수 있습니다. 주소 형식이 유효하거나 위험 신호가 없다는 사실은 안전을 보장하지 않습니다. 거래, 자금 이동, 지급 승인이나 복구 보장을 수행하지 않으며, 결과는 투자 자문이 아닙니다. 영어와 한국어 안내를 지원합니다."
           }
         },
         "countries": [

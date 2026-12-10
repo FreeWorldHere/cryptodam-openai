@@ -1,6 +1,6 @@
 ---
 name: "hailey-reading-analysis"
-description: "Present Hailey prices and symbol readings from the CryptoDam connection (hailey_prices, hailey_symbol_brief, hailey_trending_symbols, hailey_search_symbols) with each price's source and time, and without turning a reading into advice."
+description: "Present Hailey prices and symbol readings from the CryptoDam connection (hailey_prices, hailey_symbol_brief, hailey_trending_symbols, hailey_search_symbols) with each price's source, and its time when known, without turning a reading into advice."
 ---
 
 # Present Hailey prices and readings
@@ -16,7 +16,7 @@ Prices:
   (up to 20). Codes (`US:AAPL`, `KRX:005930`, `CRYPTO:BTC-USD`), tickers and
   names (`삼성전자`) all work.
 - Give each price with its currency, change and change %, what the change is
-  measured against (`change_basis`), its time (`as_of`) and its `source`:
+  measured against (`change_basis`), its time (`as_of`) when known, and its `source`:
   **한국거래소 통계정보** for Korean stocks (the latest daily close), Massive for
   U.S. stocks (the latest daily close) and Kraken for crypto (the latest stored
   price, its change over 24 hours).
@@ -35,8 +35,8 @@ Prices:
 Readings:
 
 - Find an unknown code with `hailey_search_symbols`, then call
-  `hailey_symbol_brief` once per symbol. Open with its price and time and the
-  date of the latest close the readings use.
+  `hailey_symbol_brief` once per symbol. Open with its price, its time when
+  known, and the date of the latest close the readings use.
 - Report trend, RSI, volatility and volume as returned. A high RSI is a reading,
   not a sell signal. Always pair the trend rule's state with its record and
   confidence; when the confidence is `short` or `weak`, say the rule has not
