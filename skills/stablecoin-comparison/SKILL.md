@@ -15,7 +15,7 @@ comparison is not offered right now.
    (`USDC, USDT, DAI`), or with none for every coin the Risk Center lists.
 2. Keep the returned order and the same columns for each coin: issuer, peg,
    type and `reserve_disclosure`; the latest price stored from Kraken for the
-   coin's own-currency pair, with its time, and `downside_below_peg_pct`; and
+   coin's own-currency pair, with its time when known, and `downside_below_peg_pct`; and
    the registry's `risk_notes` as written.
 3. Where no price is stored for a pair, say so; the Risk Center page, which reads
    Kraken live, may show one.
