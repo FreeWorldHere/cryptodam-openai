@@ -14,7 +14,9 @@
 | Workspace consent | `workspace:read` — saved Payday Floor plan count and summaries of authorized evidence packet versions |
 | Account consent | `account:read` — the signed-in member's own Hailey watchlist and alerts |
 | Records, each asked for separately | `protection:read` (CryptoDam protection records), `sendcheck:read` (SendCheck records), `profile:read` (Hailey profile and creator studio), `foresight:read` (Foresight paper plans), `plan:read` (the Hailey plan and its limits) |
-| Changes, each asked for separately and made only after the member confirms each one | `account:write` (the watchlist and alerts), `post:write` (publishing the member's own Hailey posts, which everyone can read and the member cannot delete), `foresight:write` (saving Foresight paper plans, never orders) |
+| Changes, each asked for separately and made only after the member confirms each one | `account:write` (the watchlist and alerts), `post:write` alone (legacy direct posts only), `foresight:write` (saving Foresight paper plans, never orders) |
+| Hailey Daily | `research:read` for official work, plus `research:community` only for opted-in contributions |
+| Compose Signal v2 | `post:review post:write` together for private drafts. Members approve in signed-in Hailey. Keep still-offered permissions from the member connection when adding drafts. |
 
 The URL is the existing service. These documents do not provision a server, change its authentication, create credentials or establish OAuth compatibility with a particular ChatGPT client. No extra identity scopes, client IDs or secret overrides are supplied here.
 

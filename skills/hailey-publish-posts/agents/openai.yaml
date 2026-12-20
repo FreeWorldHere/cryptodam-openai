@@ -1,7 +1,7 @@
 interface:
   display_name: "Hailey Posts"
-  short_description: "Publish your own post, after you read and agree"
-  default_prompt: "Use $hailey-publish-posts to help me publish my own short update on Apple under my Hailey profile."
+  short_description: "Prepare a private Compose Signal draft for review"
+  default_prompt: "Use $hailey-publish-posts to collect my disclosures and draft a private thesis on Apple for my review in Hailey."
 dependencies:
   tools:
     - type: "mcp"

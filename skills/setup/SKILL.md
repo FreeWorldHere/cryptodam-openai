@@ -26,11 +26,14 @@ activate any server capability.
   evidence packet versions), `protection:read` (CryptoDam protection records),
   `sendcheck:read` (SendCheck records), `profile:read` (Hailey profile and
   creator studio), `foresight:read` (Foresight paper plans), `plan:read` (the
-  Hailey plan and its limits), and three that change something, each only after
-  the user confirms each change: `account:write` (the watchlist and alerts),
-  `post:write` (publishing the user's own Hailey posts) and `foresight:write`
-  (saving Foresight paper plans, never orders). Existing grants keep their
-  scopes. The user chooses what to authorize. A scope error requires their
+  Hailey plan and its limits), `research:read` (official Daily research) and
+  optionally `research:community` (opted-in contributions). Watchlist and
+  alert changes (`account:write`) and Foresight paper plans (`foresight:write`,
+  never orders) need separate permission and confirmation. For Compose Signal
+  v2 request `post:review post:write` together. Keep the scopes still offered
+  by the combined member challenge. A member approves private drafts inside
+  Hailey. Only older direct `post:write` connections can post after exact
+  confirmation in chat. Never switch posting modes to bypass review. The user chooses what to authorize. A scope error requires their
   consent flow, not a different user's identity or a backend credential.
   `stupore_my_access` shows what the connection may read now.
 - Rediscover tools after the user reports completing connection. For a requested
