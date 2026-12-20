@@ -1,1 +1,1 @@
-c3d009ec8eff28410f4c04f0efc17d9c26b25cb49379c779648f119784fd6e6d  cryptodam-openai-plugin-0.4.2.zip
+0769e0be89083b1dc6ecb2fc1fab99e4c66982bbbd178c1377ec1cf14397a159  cryptodam-openai-plugin-0.5.0.zip

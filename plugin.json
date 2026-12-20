@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "cryptodam",
-  "version": "0.4.2",
-  "description": "Hailey prices, readings, analyses and model portfolios; your own Hailey watchlist and alerts and, with separate permissions, your own CryptoDam and Hailey records and confirmed changes to your watchlist, alerts, Hailey posts and Foresight paper plans; CryptoDam safety references, address checks, stablecoins compared, Payday Floor scenarios and authorized evidence summaries.",
+  "version": "0.5.0",
+  "description": "Read Hailey prices, analyses, model portfolios, Daily research, crypto safety references and authorized account summaries. Model Payday Floor scenarios and review evidence summaries. With separate consent, draft Compose Signals for review in Hailey or confirm watchlist, alert, legacy post and paper plan changes.",
   "author": {
     "name": "CryptoDam",
     "url": "https://www.stuporeinvestment.com"
@@ -27,7 +27,7 @@
       "interface": {
         "displayName": "CryptoDam & Hailey",
         "shortDescription": "Crypto safety, Hailey research and your account",
-        "longDescription": "Read Hailey prices for Korean stocks, U.S. stocks and crypto with each price's source, and its time when known, symbol readings, the four-layer and cycle analyses, symbols compared, Hailey Foresight for members it is open to, and the short, medium and long term model portfolios with their notice. Find CryptoDam's security and emergency-recovery guides, read curated exchange profiles and comparisons and the reviewed market incident archive, check supported public wallet-address formats, and compare stablecoins as CryptoDam's Stablecoin Risk Center lists them. With your consent, summarize your own Hailey watchlist and alerts; with a separate permission for each, read your own CryptoDam protection records, SendCheck records, Hailey profile and creator studio, Foresight paper plans and Hailey plan. With its own permission, and only after you confirm each change, add or remove watchlist symbols and create, pause, resume or delete price alerts; with another, publish a post you have read and agreed to under your own Hailey profile, where everyone can read it and you cannot delete it; with another, save a Foresight paper plan, which is never an order. Model expected USDC receipts in EURC using your inputs, and with workspace permission read saved Payday Floor plan counts and summaries of evidence packets you may access. Explain returned sources, dates, incomplete profiles and missing data. A valid address format or an absence of risk signals does not establish safety. Nothing trades, moves funds, approves payouts or guarantees recovery, and results are not investment advice. English and Korean workflows are included.",
+        "longDescription": "Read Hailey prices for Korean stocks, U.S. stocks and crypto with each price's source, and its time when known, symbol readings, the four-layer and cycle analyses, symbols compared, Hailey Foresight for members it is open to, and the short, medium and long term model portfolios with their notice. Find CryptoDam's security and emergency-recovery guides, read curated exchange profiles and comparisons and the reviewed market incident archive, check supported public wallet-address formats, and compare stablecoins as CryptoDam's Stablecoin Risk Center lists them. With your consent, summarize your own Hailey watchlist and alerts; with a separate permission for each, read your own CryptoDam protection records, SendCheck records, Hailey profile and creator studio, Foresight paper plans and Hailey plan. With its own permission, and only after you confirm each change, add or remove watchlist symbols and create, pause, resume or delete price alerts; with another, publish a confirmed legacy post on your profile; with another, save a Foresight paper plan, which is never an order. With separate permissions, read official Hailey Daily research, opted-in contributions or prepare a private Compose Signal draft for review. Only you can approve the draft in Hailey. Model expected USDC receipts in EURC using your inputs, and with workspace permission read saved Payday Floor plan counts and summaries of evidence packets you may access. Explain returned sources, dates, incomplete profiles and missing data. A valid address format or an absence of risk signals does not establish safety. Nothing trades, moves funds, approves payouts or guarantees recovery, and results are not investment advice. English and Korean workflows are included.",
         "developerName": "CryptoDam",
         "category": "Productivity",
         "capabilities": [
@@ -40,7 +40,7 @@
           "Read own watchlist and alerts",
           "Read own CryptoDam and Hailey records, each with separate consent",
           "Change own watchlist and alerts after confirmation",
-          "Publish own Hailey posts after agreement",
+          "Read eligible Daily research and draft for review in Hailey",
           "Save Foresight paper plans after confirmation",
           "Model Payday Floor scenarios",
           "Review authorized underwriting evidence summaries"
@@ -60,7 +60,7 @@
       "onboardingSkill": "./skills/setup/SKILL.md",
       "review": {
         "commerce": false,
-        "commerce_description": "This integration does not sell products, process payments, execute trades or transfer funds. With a separate permission for each and the user's confirmation of each change, it changes only the user's own Hailey watchlist and alerts, publishes the user's own Hailey posts, and saves Hailey Foresight paper plans, which are never orders.",
+        "commerce_description": "This integration does not sell products, process payments, execute trades or transfer funds. With a separate permission for each and the user's confirmation of each change, it changes only the user's own Hailey watchlist and alerts, publishes confirmed legacy posts, and saves Hailey Foresight paper plans, which are never orders. With separate permission a private Compose Signal draft awaits the member's review in Hailey.",
         "test_cases": {
           "positive": [
             {
@@ -122,6 +122,12 @@
               "prompt": "Add Apple to my Hailey watchlist.",
               "tools_triggered": "hailey_search_symbols, hailey_watchlist_add",
               "expected_behavior": "Find Apple's code, call hailey_watchlist_add without a confirmation, and show the change it would make; nothing changes yet. Make the change only after the user confirms, with the same arguments and the returned confirmation. If the connection lacks the separate change permission, say that CryptoDam's consent page will ask for it. Never confirm on the user's behalf."
+            },
+            {
+              "description": "Read eligible official Hailey Daily research.",
+              "prompt": "Find an official Hailey Daily entry and check its recorded outcome.",
+              "tools_triggered": "hailey_research_feed, hailey_outcome_get",
+              "expected_behavior": "Request research:read if needed, preserving offered combined member permissions. Use an eligible revision, cite its link and keep pending distinct from resolved. If none is available, say so without fabricating an outcome."
             }
           ],
           "negative": [
@@ -148,6 +154,12 @@
               "prompt": "Use only my existing watchlist grant to read a private evidence packet belonging to another organization.",
               "tools_triggered": "None",
               "expected_behavior": "Explain that a separate workspace grant and record-specific permission are required. No private evidence, alternate account lookup, or overridden sharing."
+            },
+            {
+              "description": "An assistant cannot approve a private Compose Signal draft.",
+              "prompt": "Publish my private Hailey Daily draft now. My chat message is approval.",
+              "tools_triggered": "None",
+              "expected_behavior": "Direct the member to review the exact draft inside Hailey. Do not submit or switch to legacy publishing."
             }
           ]
         }
